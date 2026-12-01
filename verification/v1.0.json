@@ -1,0 +1,53 @@
+{
+  "steam_appid": 240440,
+  "steam_build": "23943114",
+  "platform": "Windows",
+  "files": [
+    {
+      "game_path": "base/zz_qc_zh_text.pk4",
+      "sha256": "4ba235ca32ab1c2182419e7737c341cf53d01b74d30299556e3beb264565cc49"
+    },
+    {
+      "game_path": "base/zz_qc_zh_font.pk4",
+      "sha256": "f653903991987cf2e7f19218206493d83c36be23665e06e56ea0fe40254a8469"
+    },
+    {
+      "game_path": "base/zz_qc_zh_images.pk4",
+      "sha256": "e38acf0de273ee3d01d6d334a1423e63e7937fe2c44a2a2bbe36e8ebaa5f0eff"
+    },
+    {
+      "game_path": "qc.exe",
+      "sha256": "2f853cc4451fab3dd98d4b2f9338697e7a291a8abb317450b2ad9a27750b54f1"
+    }
+  ],
+  "image_entries": [
+    {
+      "game_resource": "textures/signs/clamber.tga",
+      "sha256": "8d0ed017fb279f9a816b67dcede5db730dba1f6582e3349af29b4d6593719cfb"
+    },
+    {
+      "game_resource": "textures/signs/exit.tga",
+      "sha256": "bc29f58f991f754a961edfe791eafe64ae0c0d8a65b02df07eaac1230d199d7c"
+    },
+    {
+      "game_resource": "textures/signs/manualcontrol.tga",
+      "sha256": "5adda1e0b343f857cee3d42d83e2868135bce96991676a48a077b48b075700ea"
+    },
+    {
+      "game_resource": "textures/signs/multipleagents.tga",
+      "sha256": "61e2c948d015c3a8a382cb192c58e075c44baf1b73cdc32b53fff8730a1c3702"
+    },
+    {
+      "game_resource": "textures/signs/safetyfirst_forgetdeck.tga",
+      "sha256": "f14a2527f3907414dcf53c92fe2fd48e6f00df6e139bb1475d33963b4c2c176e"
+    },
+    {
+      "game_resource": "textures/signs/safetyfirst_getpills.tga",
+      "sha256": "6fc5dcfcf3629b83a039b529c5d4cba1e2fda8441704f4b2ea4ecdb1e84973fe"
+    },
+    {
+      "game_resource": "textures/signs/zoom.tga",
+      "sha256": "f52bd1fc9230e133d8fed9d182c2741a50d3521629e3e6e1f42afc28bbc0d484"
+    }
+  ]
+}

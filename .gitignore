@@ -1,0 +1,8 @@
+/Game/
+/build/
+/engine-src/
+/engine-build/
+/quadrilateral-cowboy_text.csv
+/quadrilateral-cowboy_text.mapping.json
+/quadrilateral-cowboy_text.context.json
+__pycache__/

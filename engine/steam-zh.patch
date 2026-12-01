@@ -1,0 +1,231 @@
+diff --git a/CMakeLists.txt b/CMakeLists.txt
+index 20c9f64..1561d7b 100644
+--- a/CMakeLists.txt
++++ b/CMakeLists.txt
+@@ -502,6 +502,11 @@ ENDIF()
+ # Executable information
+ SET(CMAKE_WIN32_EXECUTABLE ON)
+ ADD_EXECUTABLE(qc ${QC_SRC})
++if(MSVC)
++    # The keyboard layouts store single-byte Windows-1252 key values.
++    set_source_files_properties(sys/win32/win_input.cpp PROPERTIES
++        COMPILE_OPTIONS "/source-charset:.1252;/execution-charset:.1252")
++endif()
+ 
+ set_target_properties(qc PROPERTIES
+     CXX_STANDARD 11
+diff --git a/d3xp/Game_local.cpp b/d3xp/Game_local.cpp
+index d253d90..983f384 100644
+--- a/d3xp/Game_local.cpp
++++ b/d3xp/Game_local.cpp
+@@ -6909,7 +6909,7 @@ bool idGameLocal::CanSave( void )
+ 
+ 	if (!cansave && gameLocal.time > 1000 /* bc 3-8-2016 hack so that this save-message doesnt appear at level start*/ )
+ 	{
+-		gameLocal.GetLocalPlayer()->Event_hudMessage("SAVING DISABLED IN THIS MAP.");
++		gameLocal.GetLocalPlayer()->Event_hudMessage(common->GetLanguageDict()->GetString( "#str_190000" ));
+ 	}
+ 
+ 	return cansave;
+diff --git a/d3xp/Player.cpp b/d3xp/Player.cpp
+index bf22789..619f681 100644
+--- a/d3xp/Player.cpp
++++ b/d3xp/Player.cpp
+@@ -10376,7 +10376,7 @@ void idPlayer::UpdatePhotoStatus( void )
+ 
+ 	this->photosTaken = totalSnapped;
+ 
+-	hud->SetStateString("photostatus", va("%d OF %d PHOTOS TAKEN", photosTaken, photosMax));
++	hud->SetStateString("photostatus", va(common->GetLanguageDict()->GetString( "#str_190001" ), photosTaken, photosMax));
+ 
+ 	if (photosTaken >= photosMax)
+ 	{
+@@ -13443,11 +13443,11 @@ void idPlayer::UseDeck( idEntity *target, idEntity *master )
+ 	//only do this header stuff once.
+ 	if (deckList->Num() <= 0)
+ 	{
+-		deckList->Push( "Bienjensu/086DX Rel. 7.139" );
+-		deckList->Push( "Copyright (c) Bienjensu Research 1959-1981" );
+-		deckList->Push( "All Rights Reserved." );
++		deckList->Push( common->GetLanguageDict()->GetString( "#str_190002" ) );
++		deckList->Push( common->GetLanguageDict()->GetString( "#str_190003" ) );
++		deckList->Push( common->GetLanguageDict()->GetString( "#str_190004" ) );
+ 		deckList->Push( " " );
+-		deckList->Push( "Type 'help' for command list." );
++		deckList->Push( common->GetLanguageDict()->GetString( "#str_190005" ) );
+ 		deckList->Push( " " );
+ 	}
+ 
+diff --git a/framework/Session.cpp b/framework/Session.cpp
+index fec1676..2c90e2e 100644
+--- a/framework/Session.cpp
++++ b/framework/Session.cpp
+@@ -1752,11 +1752,13 @@ void idSessionLocal::ExecuteMapChange( bool noFadeWipe ) {
+ LoadGame_f
+ ===============
+ */
++// The original Steam build uses this name on disk in every language.
++static const char *const qcQuickSaveName = "quicksave";
++
+ void LoadGame_f( const idCmdArgs &args ) {
+ 	console->Close();
+ 	if ( args.Argc() < 2 || idStr::Icmp(args.Argv(1), "quick" ) == 0 ) {
+-		idStr saveName = common->GetLanguageDict()->GetString( "#str_07178" );
+-		sessLocal.LoadGame( saveName );
++		sessLocal.LoadGame( qcQuickSaveName );
+ 	} else {
+ 		sessLocal.LoadGame( args.Argv(1) );
+ 	}
+@@ -1770,7 +1772,7 @@ SaveGame_f
+ void SaveGame_f( const idCmdArgs &args ) {
+ 	if ( args.Argc() < 2 || idStr::Icmp( args.Argv(1), "quick" ) == 0 ) {
+ 		idStr saveName = common->GetLanguageDict()->GetString( "#str_07178" );
+-		if ( sessLocal.SaveGame( saveName ) ) {
++		if ( sessLocal.SaveGame( qcQuickSaveName ) ) {
+ 			common->Printf( "%s\n", saveName.c_str() );
+ 		}
+ 	} else {
+@@ -2957,7 +2959,7 @@ void idSessionLocal::RunGameTic() {
+ 				
+ 				if (!idStr::Icmp( args.Argv(0), "doquicksave" ))
+ 				{
+-					saveName = common->GetLanguageDict()->GetString( "#str_07178" ); //quicksave
++					saveName = qcQuickSaveName; //quicksave
+ 				}
+ 				else if (!idStr::Icmp( args.Argv(0), "dosavestation" ))
+ 				{
+diff --git a/ui/DeviceContext.cpp b/ui/DeviceContext.cpp
+index fb92c6c..e20b609 100644
+--- a/ui/DeviceContext.cpp
++++ b/ui/DeviceContext.cpp
+@@ -30,6 +30,7 @@ If you have questions concerning this license or the applicable additional terms
+ #pragma hdrstop
+ 
+ #include "DeviceContext.h"
++#include "QcChineseFont.h"
+ 
+ idVec4 idDeviceContext::colorPurple;
+ idVec4 idDeviceContext::colorOrange;
+@@ -693,6 +694,24 @@ int idDeviceContext::DrawText(float x, float y, float scale, idVec4 color, const
+ 		}
+ 
+ 		while (s && *s && count < len) {
++			const qcChineseFont::Glyph translated = qcChineseFont::Find( reinterpret_cast<const char *>( s ) );
++			if ( translated.slot >= 0 && count + translated.bytes <= len ) {
++				using namespace qcChineseFont;
++				const int page = translated.slot / slotsPerPage;
++				const int cell = translated.slot % slotsPerPage;
++				const float u = static_cast<float>( cell % columns * cellSize ) / atlasSize;
++				const float v = static_cast<float>( cell / columns * cellSize ) / atlasSize;
++				const float step = static_cast<float>( cellSize ) / atlasSize;
++				const idMaterial *atlas = declManager->FindMaterial( va( "fonts/qc_chinese/atlas%d", page ) );
++				PaintChar( x, y - 36.0f * scale, cellSize, cellSize, scale, u, v, u + step, v + step, atlas );
++				if ( cursor == count ) {
++					DrawEditCursor( x, y, scale );
++				}
++				x += Advance( scale ) + adjust;
++				s += translated.bytes;
++				count += translated.bytes;
++				continue;
++			}
+ 			if ( *s < GLYPH_START || *s > GLYPH_END ) {
+ 				s++;
+ 				continue;
+@@ -765,34 +784,25 @@ int idDeviceContext::CharWidth( const char c, float scale ) {
+ }
+ 
+ int idDeviceContext::TextWidth( const char *text, float scale, int limit ) {
+-	int i, width;
+-
+ 	SetFontByScale( scale );
+-	const glyphInfo_t *glyphs = useFont->glyphs;
+-
+-	if ( text == NULL ) {
++	if ( !text ) {
+ 		return 0;
+ 	}
+-
+-	width = 0;
+-	if ( limit > 0 ) {
+-		for ( i = 0; text[i] != '\0' && i < limit; i++ ) {
+-			if ( idStr::IsColor( text + i ) ) {
+-				i++;
+-			} else {
+-				width += glyphs[((const unsigned char *)text)[i]].xSkip;
+-			}
++	float width = 0;
++	for ( int i = 0; text[i] && (limit <= 0 || i < limit); ) {
++		if ( idStr::IsColor( text + i ) ) {
++			i += 2;
++			continue;
+ 		}
+-	} else {
+-		for ( i = 0; text[i] != '\0'; i++ ) {
+-			if ( idStr::IsColor( text + i ) ) {
+-				i++;
+-			} else {
+-				width += glyphs[((const unsigned char *)text)[i]].xSkip;
+-			}
++		const qcChineseFont::Glyph translated = qcChineseFont::Find( text + i );
++		if ( translated.slot >= 0 && (limit <= 0 || i + translated.bytes <= limit) ) {
++			width += qcChineseFont::Advance( scale );
++			i += translated.bytes;
++		} else {
++			width += useFont->glyphs[static_cast<unsigned char>(text[i++])].xSkip * scale * useFont->glyphScale;
+ 		}
+ 	}
+-	return idMath::FtoiFast( scale * useFont->glyphScale * width );
++	return idMath::FtoiFast( width );
+ }
+ 
+ int idDeviceContext::TextHeight(const char *text, float scale, int limit) {
+@@ -819,6 +829,16 @@ int idDeviceContext::TextHeight(const char *text, float scale, int limit) {
+ 				continue;
+ 			}
+ 			else {
++				const qcChineseFont::Glyph translated = qcChineseFont::Find( s );
++				if ( translated.slot >= 0 && count + translated.bytes <= len ) {
++					const float glyphHeight = 36.0f / font->glyphScale;
++					if ( max < glyphHeight ) {
++						max = glyphHeight;
++					}
++					s += translated.bytes;
++					count += translated.bytes;
++					continue;
++				}
+ 				glyph = &font->glyphs[*(const unsigned char*)s];
+ 				if (max < glyph->height) {
+ 					max = glyph->height;
+@@ -1001,13 +1021,14 @@ int idDeviceContext::DrawText( const char *text, float textScale, int textAlign,
+ 			}
+ 		}
+ 
+-		int nextCharWidth = ( idStr::CharIsPrintable(*p) ? CharWidth( *p, textScale ) : cursorSkip );
++		const qcChineseFont::Glyph translated = qcChineseFont::Find( p );
+ 		// FIXME: this is a temp hack until the guis can be fixed not not overflow the bounding rectangles
+ 		//		  the side-effect is that list boxes and edit boxes will draw over their scroll bars
+ 		//	The following line and the !linebreak in the if statement below should be removed
+-		nextCharWidth = 0;
++		const float nextCharWidth = translated.slot >= 0 ? qcChineseFont::Advance( textScale ) : 0;
++		const bool bufferFull = len + translated.bytes >= sizeof( buff );
+ 
+-		if ( !lineBreak && ( textWidth + nextCharWidth ) > rectDraw.w ) {
++		if ( !lineBreak && (bufferFull || (len > 0 && textWidth + nextCharWidth > rectDraw.w)) ) {
+ 			// The next character will cause us to overflow, if we haven't yet found a suitable
+ 			// break spot, set it to be this character
+ 			if ( len > 0 && newLine == 0 ) {
+@@ -1082,6 +1103,14 @@ int idDeviceContext::DrawText( const char *text, float textScale, int textAlign,
+ 			continue;
+ 		}
+ 
++		if ( translated.slot >= 0 ) {
++			memcpy( buff + len, p, translated.bytes );
++			len += translated.bytes;
++			p += translated.bytes;
++			buff[len] = '\0';
++			textWidth += nextCharWidth;
++			continue;
++		}
+ 		buff[len++] = *p++;
+ 		buff[len] = '\0';
+ 		// update the width

@@ -1,0 +1,4 @@
+/*_text.csv -text -whitespace
+/*_text_translated.csv -text -whitespace
+engine/steam-zh.patch text eol=lf -whitespace
+engine/NotoSansSC-OFL.txt -whitespace

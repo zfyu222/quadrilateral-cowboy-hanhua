@@ -1,0 +1,9 @@
+{
+  "official_page": "https://store.steampowered.com/app/240440/Quadrilateral_Cowboy/",
+  "official_artwork_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/240440/library_hero.jpg",
+  "reference_file": "steam-library-hero.jpg",
+  "release_artwork": "title.png",
+  "localized_title": "四边形牛仔",
+  "branding": "子非鱼汉化",
+  "method": "Codex ImageGen edit with official Steam artwork as the reference"
+}
