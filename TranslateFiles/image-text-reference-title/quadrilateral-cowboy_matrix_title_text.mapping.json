@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "csv_sha256": "46619068f7bc66b993ad5871307703c4db0e9303362c60df1fa12881455fcc83",
+  "records": 1,
+  "regions": [
+    {
+      "csv_row": 1,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "box": [
+        206,
+        25,
+        307,
+        37
+      ],
+      "region_id": "matrix-title-accurate",
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "The identical Apollo engineering drawing title in the NASA original clearly reads TABLE 2-I. Preserve the Roman numeral I in 2-I. LM means lunar module.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    }
+  ]
+}

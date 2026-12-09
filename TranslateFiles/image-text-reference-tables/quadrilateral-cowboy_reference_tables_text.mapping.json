@@ -1,0 +1,3665 @@
+{
+  "schema": 1,
+  "csv_sha256": "e29fd837f9f81e96bc119c9442dde2c1832ff1b02c1de54b58a42942374a9143",
+  "records": 118,
+  "regions": [
+    {
+      "csv_row": 1,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-1",
+      "box": [
+        113,
+        53,
+        238,
+        58
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 300.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 2,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-2",
+      "box": [
+        113,
+        58,
+        238,
+        63
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 301.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 3,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-3",
+      "box": [
+        113,
+        63,
+        238,
+        68
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 302.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 4,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-4",
+      "box": [
+        113,
+        68,
+        238,
+        73
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 303.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 5,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-5",
+      "box": [
+        113,
+        73,
+        238,
+        78
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 304.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 6,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-6",
+      "box": [
+        113,
+        78,
+        238,
+        83
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 305.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 7,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-7",
+      "box": [
+        113,
+        83,
+        238,
+        88
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 306.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 8,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-8",
+      "box": [
+        113,
+        92,
+        238,
+        97
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 307.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 9,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-9",
+      "box": [
+        113,
+        97,
+        238,
+        102
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 308.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 10,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-10",
+      "box": [
+        113,
+        102,
+        238,
+        107
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 309.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 11,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-11",
+      "box": [
+        113,
+        108,
+        238,
+        113
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 310.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 12,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-12",
+      "box": [
+        163,
+        112,
+        221,
+        117
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: V.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 13,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-13",
+      "box": [
+        113,
+        114,
+        238,
+        119
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 350.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 14,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-14",
+      "box": [
+        113,
+        120,
+        238,
+        125
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 351.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 15,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-15",
+      "box": [
+        113,
+        125,
+        238,
+        130
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 352.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 16,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-16",
+      "box": [
+        113,
+        130,
+        238,
+        135
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 353.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 17,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-17",
+      "box": [
+        113,
+        135,
+        238,
+        140
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 354.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 18,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-18",
+      "box": [
+        113,
+        140,
+        238,
+        145
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 355.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 19,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-19",
+      "box": [
+        113,
+        145,
+        238,
+        150
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 356.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 20,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-20",
+      "box": [
+        113,
+        150,
+        238,
+        155
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 357.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 21,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-21",
+      "box": [
+        113,
+        156,
+        238,
+        161
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 358.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 22,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-22",
+      "box": [
+        113,
+        179,
+        238,
+        184
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 400.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 23,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-23",
+      "box": [
+        113,
+        184,
+        238,
+        189
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 401.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 24,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-24",
+      "box": [
+        113,
+        189,
+        238,
+        194
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 402.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 25,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-25",
+      "box": [
+        113,
+        194,
+        238,
+        199
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 403.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 26,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-26",
+      "box": [
+        113,
+        199,
+        238,
+        204
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 404.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 27,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-27",
+      "box": [
+        113,
+        204,
+        238,
+        209
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 405.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 28,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-28",
+      "box": [
+        113,
+        209,
+        238,
+        214
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 406.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 29,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-29",
+      "box": [
+        113,
+        214,
+        238,
+        219
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 407.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 30,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-30",
+      "box": [
+        113,
+        219,
+        238,
+        224
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 408.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 31,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-31",
+      "box": [
+        113,
+        224,
+        238,
+        229
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 409.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 32,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-32",
+      "box": [
+        113,
+        229,
+        238,
+        234
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 410.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 33,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-33",
+      "box": [
+        113,
+        234,
+        238,
+        239
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 411.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 34,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-34",
+      "box": [
+        113,
+        239,
+        238,
+        244
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 412.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 35,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-35",
+      "box": [
+        113,
+        244,
+        238,
+        249
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 413.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 36,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-36",
+      "box": [
+        113,
+        249,
+        238,
+        254
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 414.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 37,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-37",
+      "box": [
+        113,
+        254,
+        238,
+        259
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 415.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 38,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-38",
+      "box": [
+        113,
+        259,
+        238,
+        264
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 416.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 39,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-39",
+      "box": [
+        113,
+        264,
+        238,
+        269
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 417.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 40,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-40",
+      "box": [
+        113,
+        269,
+        238,
+        274
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 418.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 41,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-41",
+      "box": [
+        113,
+        274,
+        238,
+        279
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 419.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 42,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-42",
+      "box": [
+        113,
+        279,
+        238,
+        284
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 420.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 43,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-43",
+      "box": [
+        113,
+        285,
+        238,
+        290
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 421.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 44,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-44",
+      "box": [
+        113,
+        294,
+        238,
+        299
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 422.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 45,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-45",
+      "box": [
+        113,
+        299,
+        238,
+        304
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 423.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 46,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-46",
+      "box": [
+        113,
+        304,
+        238,
+        309
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 424.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 47,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-47",
+      "box": [
+        113,
+        309,
+        238,
+        314
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 425.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 48,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-48",
+      "box": [
+        113,
+        314,
+        238,
+        319
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 426.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 49,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-49",
+      "box": [
+        113,
+        319,
+        238,
+        324
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 427.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 50,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-50",
+      "box": [
+        113,
+        324,
+        238,
+        329
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 428.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 51,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-51",
+      "box": [
+        113,
+        329,
+        238,
+        334
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 429.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 52,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-52",
+      "box": [
+        113,
+        334,
+        238,
+        339
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 430.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 53,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-53",
+      "box": [
+        113,
+        339,
+        238,
+        344
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 431.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 54,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-54",
+      "box": [
+        113,
+        344,
+        238,
+        349
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 432.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 55,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-55",
+      "box": [
+        113,
+        364,
+        238,
+        369
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 500.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 56,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-56",
+      "box": [
+        113,
+        369,
+        238,
+        374
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 501.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 57,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-57",
+      "box": [
+        113,
+        374,
+        238,
+        379
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 502.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 58,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-58",
+      "box": [
+        113,
+        379,
+        238,
+        384
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 503.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 59,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-59",
+      "box": [
+        113,
+        385,
+        238,
+        390
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 504.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 60,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-60",
+      "box": [
+        113,
+        390,
+        238,
+        395
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 505.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 61,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-61",
+      "box": [
+        113,
+        395,
+        238,
+        400
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 506.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 62,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-62",
+      "box": [
+        113,
+        400,
+        238,
+        405
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 507.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 63,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-63",
+      "box": [
+        113,
+        405,
+        238,
+        410
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 508.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 64,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-64",
+      "box": [
+        113,
+        410,
+        238,
+        415
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 509.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 65,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-65",
+      "box": [
+        113,
+        415,
+        238,
+        420
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 510.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 66,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-66",
+      "box": [
+        113,
+        420,
+        238,
+        425
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 511.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 67,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-67",
+      "box": [
+        113,
+        425,
+        238,
+        430
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 512.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 68,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-68",
+      "box": [
+        113,
+        430,
+        238,
+        435
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 513.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 69,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-69",
+      "box": [
+        240,
+        411,
+        255,
+        416
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 509-zone.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 70,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-70",
+      "box": [
+        113,
+        458,
+        238,
+        463
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 600.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 71,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-71",
+      "box": [
+        113,
+        463,
+        238,
+        468
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 601.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 72,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-72",
+      "box": [
+        113,
+        468,
+        238,
+        473
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 602.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 73,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-73",
+      "box": [
+        113,
+        473,
+        238,
+        478
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 603.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 74,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-74",
+      "box": [
+        113,
+        479,
+        238,
+        484
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 604.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 75,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-75",
+      "box": [
+        270,
+        52,
+        395,
+        57
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 605.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 76,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-76",
+      "box": [
+        270,
+        57,
+        395,
+        62
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 606.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 77,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-77",
+      "box": [
+        270,
+        62,
+        395,
+        67
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 607.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 78,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-78",
+      "box": [
+        270,
+        67,
+        395,
+        72
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 608.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 79,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-79",
+      "box": [
+        270,
+        72,
+        395,
+        77
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 609.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 80,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-80",
+      "box": [
+        270,
+        77,
+        395,
+        82
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 610.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 81,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-81",
+      "box": [
+        270,
+        82,
+        395,
+        87
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 611.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 82,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-82",
+      "box": [
+        270,
+        87,
+        395,
+        92
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 612.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 83,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-83",
+      "box": [
+        270,
+        92,
+        395,
+        97
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 613.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 84,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-84",
+      "box": [
+        270,
+        97,
+        395,
+        102
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 614.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 85,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-85",
+      "box": [
+        270,
+        102,
+        395,
+        107
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 615.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 86,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-86",
+      "box": [
+        270,
+        108,
+        395,
+        113
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 616.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 87,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-87",
+      "box": [
+        270,
+        113,
+        395,
+        118
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 617.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 88,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-88",
+      "box": [
+        270,
+        122,
+        395,
+        127
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 618.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 89,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-89",
+      "box": [
+        270,
+        127,
+        395,
+        132
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 619.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 90,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-90",
+      "box": [
+        270,
+        132,
+        395,
+        137
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 620.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 91,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-91",
+      "box": [
+        270,
+        138,
+        395,
+        143
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 621.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 92,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-92",
+      "box": [
+        270,
+        143,
+        395,
+        148
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 622.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 93,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-93",
+      "box": [
+        270,
+        148,
+        395,
+        153
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 623.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 94,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-94",
+      "box": [
+        270,
+        154,
+        395,
+        159
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 700.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 95,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-95",
+      "box": [
+        270,
+        159,
+        395,
+        164
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 701.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 96,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-96",
+      "box": [
+        270,
+        165,
+        395,
+        170
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 702.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 97,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-97",
+      "box": [
+        270,
+        170,
+        395,
+        175
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 703.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 98,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-98",
+      "box": [
+        270,
+        175,
+        395,
+        180
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 704.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 99,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-99",
+      "box": [
+        270,
+        180,
+        395,
+        185
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 705.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 100,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-100",
+      "box": [
+        270,
+        185,
+        395,
+        190
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 706.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 101,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-101",
+      "box": [
+        270,
+        190,
+        395,
+        195
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 707.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 102,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-102",
+      "box": [
+        270,
+        210,
+        395,
+        215
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 711.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 103,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-103",
+      "box": [
+        270,
+        214,
+        395,
+        219
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 712.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 104,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-104",
+      "box": [
+        270,
+        219,
+        395,
+        224
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 713.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 105,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-105",
+      "box": [
+        270,
+        229,
+        395,
+        234
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 715.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 106,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-106",
+      "box": [
+        270,
+        255,
+        395,
+        260
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 800.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 107,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-107",
+      "box": [
+        270,
+        260,
+        395,
+        265
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 801.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 108,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-108",
+      "box": [
+        270,
+        271,
+        395,
+        276
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 803.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 109,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-109",
+      "box": [
+        270,
+        276,
+        395,
+        281
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 804.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 110,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-110",
+      "box": [
+        270,
+        286,
+        395,
+        291
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 806.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 111,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-111",
+      "box": [
+        270,
+        291,
+        395,
+        296
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 807.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 112,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-112",
+      "box": [
+        270,
+        296,
+        395,
+        301
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 808.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 113,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-113",
+      "box": [
+        270,
+        301,
+        395,
+        306
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 809.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 114,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "reference-lookup-114",
+      "box": [
+        270,
+        306,
+        395,
+        311
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo lunar module equipment name rendered as prop text. A/S = ascent stage, D/S = descent stage. Retain model numbers, counts and initialisms. Keep each label brief. Game table item: 810.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Lunar_Module_Equipment_Locations_2_of_2.jpg"
+      }
+    },
+    {
+      "csv_row": 115,
+      "image_id": "24720492fafaae60297e3c23e175f947a4446cd09c774be6621f21117a971b32",
+      "region_id": "reference-lookup-115",
+      "box": [
+        41,
+        49,
+        124,
+        121
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_verb.tga.png",
+          "file_sha256": "bcebafcd34e63768697432273d2755c0db4ba54c54969c6404ce5fd6ab50c0e0",
+          "image_id": "24720492fafaae60297e3c23e175f947a4446cd09c774be6621f21117a971b32",
+          "width": 256,
+          "height": 256,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_verb.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo guidance-computer lookup plate. Translate descriptive text, preserving every original lookup number including leading zeros, program names, variable identifiers and engineering initialisms. Preserve original row count and ordering. Use short descriptions. The game uses different program commands.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Agc_verb-noun-list.jpg"
+      }
+    },
+    {
+      "csv_row": 116,
+      "image_id": "24720492fafaae60297e3c23e175f947a4446cd09c774be6621f21117a971b32",
+      "region_id": "reference-lookup-116",
+      "box": [
+        135,
+        49,
+        219,
+        121
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_verb.tga.png",
+          "file_sha256": "bcebafcd34e63768697432273d2755c0db4ba54c54969c6404ce5fd6ab50c0e0",
+          "image_id": "24720492fafaae60297e3c23e175f947a4446cd09c774be6621f21117a971b32",
+          "width": 256,
+          "height": 256,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_verb.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo guidance-computer lookup plate. Translate descriptive text, preserving every original lookup number including leading zeros, program names, variable identifiers and engineering initialisms. Preserve original row count and ordering. Use short descriptions. The game uses different program commands.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Agc_verb-noun-list.jpg"
+      }
+    },
+    {
+      "csv_row": 117,
+      "image_id": "24720492fafaae60297e3c23e175f947a4446cd09c774be6621f21117a971b32",
+      "region_id": "reference-lookup-117",
+      "box": [
+        39,
+        144,
+        124,
+        208
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_verb.tga.png",
+          "file_sha256": "bcebafcd34e63768697432273d2755c0db4ba54c54969c6404ce5fd6ab50c0e0",
+          "image_id": "24720492fafaae60297e3c23e175f947a4446cd09c774be6621f21117a971b32",
+          "width": 256,
+          "height": 256,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_verb.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo guidance-computer lookup plate. Translate descriptive text, preserving every original lookup number including leading zeros, program names, variable identifiers and engineering initialisms. Preserve original row count and ordering. Use short descriptions. The game uses different program commands.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Agc_verb-noun-list.jpg"
+      }
+    },
+    {
+      "csv_row": 118,
+      "image_id": "24720492fafaae60297e3c23e175f947a4446cd09c774be6621f21117a971b32",
+      "region_id": "reference-lookup-118",
+      "box": [
+        132,
+        136,
+        218,
+        207
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_verb.tga.png",
+          "file_sha256": "bcebafcd34e63768697432273d2755c0db4ba54c54969c6404ce5fd6ab50c0e0",
+          "image_id": "24720492fafaae60297e3c23e175f947a4446cd09c774be6621f21117a971b32",
+          "width": 256,
+          "height": 256,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_verb.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Apollo guidance-computer lookup plate. Translate descriptive text, preserving every original lookup number including leading zeros, program names, variable identifiers and engineering initialisms. Preserve original row count and ordering. Use short descriptions. The game uses different program commands.",
+        "reference": "https://commons.wikimedia.org/wiki/File:Agc_verb-noun-list.jpg"
+      }
+    }
+  ]
+}

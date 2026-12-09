@@ -1,18 +1,68 @@
 """Build a separate PK4 containing validated replacement text resources."""
 
 import argparse
+from math import ceil
 from pathlib import Path
 import re
 from zipfile import ZIP_DEFLATED, ZipFile
 
 from extract_pk4 import GAME_NAME, PROJECT, STRING, decode_source, mask_comments, read_index, resource_fields
+from gui_layout import choice_keys, fit_windows
 from native_fields import native_fields, native_locator
+from video_subtitles import subtitle_windows
 from workflow_resource_occurrences import project_resolutions
 
 
 UNESCAPED_QUOTE = re.compile(r'(?:^|[^\\])(?:\\\\)*"')
 SCRIPT_ESCAPE = re.compile(rb'\\(.)')
 SCRIPT_ESCAPES = dict(zip(b'\\nrtvbfa\'"?', b'\\\n\r\t\v\b\f\a\'"?'))
+
+HUD_MOUSE_BADGE = re.compile(
+    rb'(windowDef[ \t]+(?:getGui(?:Right|Left(?:Drop)?|Mwheel2?|_(?:pickable|gettable|useable)\w*)'
+    rb'|placerUI_[ab]|stickyUI_a)\s*\{\s*rect[ \t]+)'
+    rb'(\d+),(0|450),(\d+),20(\s+text[ \t]+")([^"\r\n]+)("\s+textalign[ \t]+0\s+)'
+    rb'textalignx[ \t]+\d+(\s+backcolor[ \t]+1,1,1,1\s+forecolor[ \t]+0,0,0,1\s+)'
+    rb'textscale[ \t]+0\.6(?=\s+matcolor[^{}]+windowDef[ \t]+mouseicon)'
+)
+HUD_BADGE_SCALE = 0.32
+HUD_MOUSE_ICON_WIDTH = 20
+HUD_HAN_ADVANCE = 43  # ui/QcChineseFont.h
+HUD_PLACE = 'pak000.pk4/guis/hud.gui#45681:45686:text'
+HUD_PLACE_OTHER_MODE = 'pak000.pk4/guis/hud.gui#46889:46894:text'
+DECK_MAIL_END = 'pak000.pk4/script/deck_world_mail.script#1597:1613:deck_print'
+BLINK_DISPLAY_SCRIPTS = {'script/ai_player.script', 'script/deck_world.script'}
+BLINK_DISPLAY_SUFFIXES = (': ', ': <unassigned>', ' = ', ' = <unassigned>')
+
+
+def fit_hud_mouse_badges(data):
+    # The CJK atlas uses larger advances than the Latin font. A badge must fit
+    # its text in one line after the mouse icon, including the entire hold action.
+    def fit(match):
+        prefix, x, y, width, text_setup, label, alignment, colors = match.groups()
+        label = label.strip()
+        count = len(label.decode('utf-8'))
+        needed = HUD_MOUSE_ICON_WIDTH + count * HUD_HAN_ADVANCE * HUD_BADGE_SCALE + 2
+        width = max(int(width), ceil(needed))
+        if int(x) + width > 640:
+            raise ValueError(f'Mouse badge crosses the HUD boundary: {label!r}')
+        return (
+            prefix + b','.join((x, y, str(width).encode('ascii'), b'20'))
+            + text_setup + label + alignment
+            + b'textalignx\t20' + newline + b'\t\t\ttextaligny\t3' + colors
+            + b'textscale\t' + str(HUD_BADGE_SCALE).encode('ascii')
+        )
+
+    newline = b'\r\n' if b'\r\n' in data else b'\n'
+    matches = list(HUD_MOUSE_BADGE.finditer(mask_comments(data)))
+    if len(matches) != 18:
+        raise ValueError(f'Expected all 18 live HUD mouse badges, got {len(matches)}')
+    parts = []
+    start = 0
+    for match in matches:
+        parts.extend((data[start:match.start()], fit(match)))
+        start = match.end()
+    parts.append(data[start:])
+    return b''.join(parts)
 
 
 def replacement_bytes(path, original, source, target):
@@ -73,16 +123,35 @@ def build_resources(index, resolver):
             locator = f'{Path(pak.filename).name}/{name}#{start}:{end}:{field}'
             source = decode_source(original).replace('\r\n', '\n').replace('\r', '\n')
             target = resolver.resolve(locator, source)
+            if locator == HUD_PLACE and source == 'place' and target == '名次':
+                # Reuse the approved button label for this same action in placerUI3.
+                other = resolver.mapping[HUD_PLACE_OTHER_MODE]
+                if resolver.sources[other] != source or resolver.targets[other] != '放置':
+                    raise ValueError('The placement label evidence changed')
+                target = resolver.targets[other]
+            if locator == DECK_MAIL_END and source == target == '<end of message>':
+                target = '<邮件结束>'
+            if name in BLINK_DISPLAY_SCRIPTS and source.startswith(' blink(s)'):
+                # These literals follow a numeric expression in HUD and Deck output.
+                suffix = source[len(' blink(s)'):]
+                if suffix not in BLINK_DISPLAY_SUFFIXES or target != ' 眨眼(s)' + suffix:
+                    raise ValueError(f'Unexpected blink count label at {locator}: {target!r}')
+                target = ' 次眨眼' + suffix.replace('<unassigned>', '<未绑定>')
             parts.extend((data[previous:start], replacement_bytes(name, original, source, target)))
             previous = end
         parts.append(data[previous:])
         updated = b''.join(parts)
+        if name == 'guis/hud.gui':
+            updated = fit_hud_mouse_badges(updated)
+        updated = fit_windows(name, updated)
+        if name == 'guis/mainmenu.gui':
+            updated = subtitle_windows(updated, index)
         if updated != data:
             changed[entry.filename] = updated
     language = 'strings/english.lang'
     pak, entry = index[language]
     table = changed.get(entry.filename, pak.read(entry))
-    additions = []
+    additions = list(choice_keys(table))
     for path, _, source, key in native_fields():
         locator = native_locator(path, key)
         target = resolver.resolve(locator, source)

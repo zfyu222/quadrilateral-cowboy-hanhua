@@ -8,6 +8,10 @@ from zipfile import ZIP_DEFLATED, ZipFile
 
 from PIL import Image, ImageDraw, ImageFont
 
+from extract_pk4 import GAME_NAME
+from gui_layout import CHOICE_TEXT
+from video_subtitles import CAPTION_DIR
+
 
 ROOT = 'fonts/qc_chinese'
 CELL = 40
@@ -50,7 +54,10 @@ def main():
     parser.add_argument('--font', required=True, type=Path)
     parser.add_argument('--out', required=True, type=Path)
     args = parser.parse_args()
-    characters = sorted(set(translated_glyphs(args.translated)))
+    supplemental = {char for label in CHOICE_TEXT.values() for char in label}
+    caption_translation = CAPTION_DIR / f'{GAME_NAME}_video_text_translated.csv'
+    characters = sorted(set(translated_glyphs(args.translated))
+                        | set(translated_glyphs(caption_translation)) | supplemental)
     if not characters:
         parser.error('No Chinese or full-width glyphs in the translated CSV')
 

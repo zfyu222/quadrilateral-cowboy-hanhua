@@ -1,0 +1,1237 @@
+{
+  "schema": 1,
+  "csv_sha256": "f360a6cd8f495569451a491e717ec359b4e1ead112b32b0a5e7bd6f6a6824b5d",
+  "records": 41,
+  "regions": [
+    {
+      "csv_row": 1,
+      "image_id": "3c3e65838f7f011bff3bf023b81e432cc6f60ecdabc1d0c41c17fb97659a9db5",
+      "region_id": "late-print-1",
+      "box": [
+        373,
+        473,
+        461,
+        499
+      ],
+      "sources": [
+        {
+          "path": "models/book_pink/page.tga.png",
+          "file_sha256": "5b7763cd420ac8d7446225209248aa5e84e6a287d0a4854cd5991e6fd36a6c7d",
+          "image_id": "3c3e65838f7f011bff3bf023b81e432cc6f60ecdabc1d0c41c17fb97659a9db5",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/book_pink/page.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "The actual typed input is blacked out in-game. Translate only the visible prefix, and preserve the blot and residual c at its edge."
+      }
+    },
+    {
+      "csv_row": 2,
+      "image_id": "f6190d20c0d5670924babbcf2d74a7ff319a4e80fc08a9570522df83de04b052",
+      "region_id": "late-print-2",
+      "box": [
+        15,
+        124,
+        75,
+        137
+      ],
+      "sources": [
+        {
+          "path": "models/envirosuit/skin.tga.png",
+          "file_sha256": "80cb8934cc3c38a76a19785335df662eb319fcb177798574eb3d0b7d19418928",
+          "image_id": "f6190d20c0d5670924babbcf2d74a7ff319a4e80fc08a9570522df83de04b052",
+          "width": 256,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/envirosuit/skin.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Breathing suit print. Use 新艾雷斯 for Nuevos Aires. The tiny four-line warning refers to strands unraveling due to cylinder damage."
+      }
+    },
+    {
+      "csv_row": 3,
+      "image_id": "f6190d20c0d5670924babbcf2d74a7ff319a4e80fc08a9570522df83de04b052",
+      "region_id": "late-print-3",
+      "box": [
+        15,
+        136,
+        76,
+        147
+      ],
+      "sources": [
+        {
+          "path": "models/envirosuit/skin.tga.png",
+          "file_sha256": "80cb8934cc3c38a76a19785335df662eb319fcb177798574eb3d0b7d19418928",
+          "image_id": "f6190d20c0d5670924babbcf2d74a7ff319a4e80fc08a9570522df83de04b052",
+          "width": 256,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/envirosuit/skin.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Breathing suit print. Use 新艾雷斯 for Nuevos Aires. The tiny four-line warning refers to strands unraveling due to cylinder damage."
+      }
+    },
+    {
+      "csv_row": 4,
+      "image_id": "f6190d20c0d5670924babbcf2d74a7ff319a4e80fc08a9570522df83de04b052",
+      "region_id": "late-print-4",
+      "box": [
+        15,
+        147,
+        71,
+        158
+      ],
+      "sources": [
+        {
+          "path": "models/envirosuit/skin.tga.png",
+          "file_sha256": "80cb8934cc3c38a76a19785335df662eb319fcb177798574eb3d0b7d19418928",
+          "image_id": "f6190d20c0d5670924babbcf2d74a7ff319a4e80fc08a9570522df83de04b052",
+          "width": 256,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/envirosuit/skin.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Breathing suit print. Use 新艾雷斯 for Nuevos Aires. The tiny four-line warning refers to strands unraveling due to cylinder damage."
+      }
+    },
+    {
+      "csv_row": 5,
+      "image_id": "f6190d20c0d5670924babbcf2d74a7ff319a4e80fc08a9570522df83de04b052",
+      "region_id": "late-print-5",
+      "box": [
+        15,
+        159,
+        77,
+        171
+      ],
+      "sources": [
+        {
+          "path": "models/envirosuit/skin.tga.png",
+          "file_sha256": "80cb8934cc3c38a76a19785335df662eb319fcb177798574eb3d0b7d19418928",
+          "image_id": "f6190d20c0d5670924babbcf2d74a7ff319a4e80fc08a9570522df83de04b052",
+          "width": 256,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/envirosuit/skin.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Breathing suit print. Use 新艾雷斯 for Nuevos Aires. The tiny four-line warning refers to strands unraveling due to cylinder damage."
+      }
+    },
+    {
+      "csv_row": 6,
+      "image_id": "f6190d20c0d5670924babbcf2d74a7ff319a4e80fc08a9570522df83de04b052",
+      "region_id": "late-print-6",
+      "box": [
+        139,
+        170,
+        208,
+        195
+      ],
+      "sources": [
+        {
+          "path": "models/envirosuit/skin.tga.png",
+          "file_sha256": "80cb8934cc3c38a76a19785335df662eb319fcb177798574eb3d0b7d19418928",
+          "image_id": "f6190d20c0d5670924babbcf2d74a7ff319a4e80fc08a9570522df83de04b052",
+          "width": 256,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/envirosuit/skin.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Breathing suit print. Use 新艾雷斯 for Nuevos Aires. The tiny four-line warning refers to strands unraveling due to cylinder damage."
+      }
+    },
+    {
+      "csv_row": 7,
+      "image_id": "f6190d20c0d5670924babbcf2d74a7ff319a4e80fc08a9570522df83de04b052",
+      "region_id": "late-print-7",
+      "box": [
+        70,
+        301,
+        191,
+        314
+      ],
+      "sources": [
+        {
+          "path": "models/envirosuit/skin.tga.png",
+          "file_sha256": "80cb8934cc3c38a76a19785335df662eb319fcb177798574eb3d0b7d19418928",
+          "image_id": "f6190d20c0d5670924babbcf2d74a7ff319a4e80fc08a9570522df83de04b052",
+          "width": 256,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/envirosuit/skin.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Breathing suit print. Use 新艾雷斯 for Nuevos Aires. The tiny four-line warning refers to strands unraveling due to cylinder damage."
+      }
+    },
+    {
+      "csv_row": 8,
+      "image_id": "5cbdbcec278d4f15cd23dfa76c606b0ded1a64d851ed232662c274f7b94db0e3",
+      "region_id": "late-print-8",
+      "box": [
+        32,
+        48,
+        215,
+        62
+      ],
+      "sources": [
+        {
+          "path": "models/gunarm/skin.tga.png",
+          "file_sha256": "1325b0de7a1f99777ccfc6fa9539d07660b749489c327ec29e21b7ad121f54c0",
+          "image_id": "5cbdbcec278d4f15cd23dfa76c606b0ded1a64d851ed232662c274f7b94db0e3",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/gunarm/skin.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Fictional game label. Preserve all model names and quantities. Chantico Arsenal is a maker, use 新艾雷斯 for Nuevos Aires."
+      }
+    },
+    {
+      "csv_row": 9,
+      "image_id": "5cbdbcec278d4f15cd23dfa76c606b0ded1a64d851ed232662c274f7b94db0e3",
+      "region_id": "late-print-9",
+      "box": [
+        32,
+        74,
+        209,
+        88
+      ],
+      "sources": [
+        {
+          "path": "models/gunarm/skin.tga.png",
+          "file_sha256": "1325b0de7a1f99777ccfc6fa9539d07660b749489c327ec29e21b7ad121f54c0",
+          "image_id": "5cbdbcec278d4f15cd23dfa76c606b0ded1a64d851ed232662c274f7b94db0e3",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/gunarm/skin.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Fictional game label. Preserve all model names and quantities. Chantico Arsenal is a maker, use 新艾雷斯 for Nuevos Aires."
+      }
+    },
+    {
+      "csv_row": 10,
+      "image_id": "5cbdbcec278d4f15cd23dfa76c606b0ded1a64d851ed232662c274f7b94db0e3",
+      "region_id": "late-print-10",
+      "box": [
+        38,
+        100,
+        99,
+        113
+      ],
+      "sources": [
+        {
+          "path": "models/gunarm/skin.tga.png",
+          "file_sha256": "1325b0de7a1f99777ccfc6fa9539d07660b749489c327ec29e21b7ad121f54c0",
+          "image_id": "5cbdbcec278d4f15cd23dfa76c606b0ded1a64d851ed232662c274f7b94db0e3",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/gunarm/skin.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Fictional game label. Preserve all model names and quantities. Chantico Arsenal is a maker, use 新艾雷斯 for Nuevos Aires."
+      }
+    },
+    {
+      "csv_row": 11,
+      "image_id": "5cbdbcec278d4f15cd23dfa76c606b0ded1a64d851ed232662c274f7b94db0e3",
+      "region_id": "late-print-11",
+      "box": [
+        109,
+        100,
+        151,
+        113
+      ],
+      "sources": [
+        {
+          "path": "models/gunarm/skin.tga.png",
+          "file_sha256": "1325b0de7a1f99777ccfc6fa9539d07660b749489c327ec29e21b7ad121f54c0",
+          "image_id": "5cbdbcec278d4f15cd23dfa76c606b0ded1a64d851ed232662c274f7b94db0e3",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/gunarm/skin.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Fictional game label. Preserve all model names and quantities. Chantico Arsenal is a maker, use 新艾雷斯 for Nuevos Aires."
+      }
+    },
+    {
+      "csv_row": 12,
+      "image_id": "5cbdbcec278d4f15cd23dfa76c606b0ded1a64d851ed232662c274f7b94db0e3",
+      "region_id": "late-print-12",
+      "box": [
+        166,
+        100,
+        207,
+        113
+      ],
+      "sources": [
+        {
+          "path": "models/gunarm/skin.tga.png",
+          "file_sha256": "1325b0de7a1f99777ccfc6fa9539d07660b749489c327ec29e21b7ad121f54c0",
+          "image_id": "5cbdbcec278d4f15cd23dfa76c606b0ded1a64d851ed232662c274f7b94db0e3",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/gunarm/skin.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Fictional game label. Preserve all model names and quantities. Chantico Arsenal is a maker, use 新艾雷斯 for Nuevos Aires."
+      }
+    },
+    {
+      "csv_row": 13,
+      "image_id": "5cbdbcec278d4f15cd23dfa76c606b0ded1a64d851ed232662c274f7b94db0e3",
+      "region_id": "late-print-13",
+      "box": [
+        38,
+        119,
+        94,
+        143
+      ],
+      "sources": [
+        {
+          "path": "models/gunarm/skin.tga.png",
+          "file_sha256": "1325b0de7a1f99777ccfc6fa9539d07660b749489c327ec29e21b7ad121f54c0",
+          "image_id": "5cbdbcec278d4f15cd23dfa76c606b0ded1a64d851ed232662c274f7b94db0e3",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/gunarm/skin.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Fictional game label. Preserve all model names and quantities. Chantico Arsenal is a maker, use 新艾雷斯 for Nuevos Aires."
+      }
+    },
+    {
+      "csv_row": 14,
+      "image_id": "5cbdbcec278d4f15cd23dfa76c606b0ded1a64d851ed232662c274f7b94db0e3",
+      "region_id": "late-print-14",
+      "box": [
+        38,
+        152,
+        94,
+        178
+      ],
+      "sources": [
+        {
+          "path": "models/gunarm/skin.tga.png",
+          "file_sha256": "1325b0de7a1f99777ccfc6fa9539d07660b749489c327ec29e21b7ad121f54c0",
+          "image_id": "5cbdbcec278d4f15cd23dfa76c606b0ded1a64d851ed232662c274f7b94db0e3",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/gunarm/skin.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Fictional game label. Preserve all model names and quantities. Chantico Arsenal is a maker, use 新艾雷斯 for Nuevos Aires."
+      }
+    },
+    {
+      "csv_row": 15,
+      "image_id": "5cbdbcec278d4f15cd23dfa76c606b0ded1a64d851ed232662c274f7b94db0e3",
+      "region_id": "late-print-15",
+      "box": [
+        109,
+        132,
+        155,
+        145
+      ],
+      "sources": [
+        {
+          "path": "models/gunarm/skin.tga.png",
+          "file_sha256": "1325b0de7a1f99777ccfc6fa9539d07660b749489c327ec29e21b7ad121f54c0",
+          "image_id": "5cbdbcec278d4f15cd23dfa76c606b0ded1a64d851ed232662c274f7b94db0e3",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/gunarm/skin.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Fictional game label. Preserve all model names and quantities. Chantico Arsenal is a maker, use 新艾雷斯 for Nuevos Aires."
+      }
+    },
+    {
+      "csv_row": 16,
+      "image_id": "5cbdbcec278d4f15cd23dfa76c606b0ded1a64d851ed232662c274f7b94db0e3",
+      "region_id": "late-print-16",
+      "box": [
+        109,
+        166,
+        155,
+        179
+      ],
+      "sources": [
+        {
+          "path": "models/gunarm/skin.tga.png",
+          "file_sha256": "1325b0de7a1f99777ccfc6fa9539d07660b749489c327ec29e21b7ad121f54c0",
+          "image_id": "5cbdbcec278d4f15cd23dfa76c606b0ded1a64d851ed232662c274f7b94db0e3",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/gunarm/skin.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Fictional game label. Preserve all model names and quantities. Chantico Arsenal is a maker, use 新艾雷斯 for Nuevos Aires."
+      }
+    },
+    {
+      "csv_row": 17,
+      "image_id": "5cbdbcec278d4f15cd23dfa76c606b0ded1a64d851ed232662c274f7b94db0e3",
+      "region_id": "late-print-17",
+      "box": [
+        33,
+        186,
+        216,
+        199
+      ],
+      "sources": [
+        {
+          "path": "models/gunarm/skin.tga.png",
+          "file_sha256": "1325b0de7a1f99777ccfc6fa9539d07660b749489c327ec29e21b7ad121f54c0",
+          "image_id": "5cbdbcec278d4f15cd23dfa76c606b0ded1a64d851ed232662c274f7b94db0e3",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/gunarm/skin.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Fictional game label. Preserve all model names and quantities. Chantico Arsenal is a maker, use 新艾雷斯 for Nuevos Aires."
+      }
+    },
+    {
+      "csv_row": 18,
+      "image_id": "2ff0b5670db585f0dd960e2fb961515fb7b6e9dbb6443cc5a289e1916f30f565",
+      "region_id": "late-print-18",
+      "box": [
+        380,
+        377,
+        423,
+        512
+      ],
+      "sources": [
+        {
+          "path": "models/painting/badmintontourney.tga.png",
+          "file_sha256": "14558f87994d716e0254f5f8cba673afada38f3db110c8fc8474f6a48f401a31",
+          "image_id": "2ff0b5670db585f0dd960e2fb961515fb7b6e9dbb6443cc5a289e1916f30f565",
+          "width": 1024,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/painting/badmintontourney.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "The visible clipped city name is Nuevos Aires, consistently translated as 新艾雷斯 in this game. The texture intentionally crops the first part. Render the complete Chinese city name to keep it recognizable."
+      }
+    },
+    {
+      "csv_row": 19,
+      "image_id": "bb5d3b844fbc51b4bba9525927d3a025979b5dfd05ac408bdcd9ca4bfe3d62d0",
+      "region_id": "late-print-19",
+      "box": [
+        9,
+        205,
+        213,
+        291
+      ],
+      "sources": [
+        {
+          "path": "models/scotch/skin.tga.png",
+          "file_sha256": "d6552b9054e5b44eebcb117c063e5f966ce36d41cb72b6716444632de98088df",
+          "image_id": "bb5d3b844fbc51b4bba9525927d3a025979b5dfd05ac408bdcd9ca4bfe3d62d0",
+          "width": 256,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/scotch/skin.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Use 黑豹皮尔森 for the producer and 新艾雷斯 for the city. This is printed on the purple part of the canted label."
+      }
+    },
+    {
+      "csv_row": 20,
+      "image_id": "bb5d3b844fbc51b4bba9525927d3a025979b5dfd05ac408bdcd9ca4bfe3d62d0",
+      "region_id": "late-print-20",
+      "box": [
+        8,
+        282,
+        73,
+        318
+      ],
+      "sources": [
+        {
+          "path": "models/scotch/skin.tga.png",
+          "file_sha256": "d6552b9054e5b44eebcb117c063e5f966ce36d41cb72b6716444632de98088df",
+          "image_id": "bb5d3b844fbc51b4bba9525927d3a025979b5dfd05ac408bdcd9ca4bfe3d62d0",
+          "width": 256,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/scotch/skin.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "ABV. Preserve 60%."
+      }
+    },
+    {
+      "csv_row": 21,
+      "image_id": "bb5d3b844fbc51b4bba9525927d3a025979b5dfd05ac408bdcd9ca4bfe3d62d0",
+      "region_id": "late-print-21",
+      "box": [
+        90,
+        243,
+        212,
+        294
+      ],
+      "sources": [
+        {
+          "path": "models/scotch/skin.tga.png",
+          "file_sha256": "d6552b9054e5b44eebcb117c063e5f966ce36d41cb72b6716444632de98088df",
+          "image_id": "bb5d3b844fbc51b4bba9525927d3a025979b5dfd05ac408bdcd9ca4bfe3d62d0",
+          "width": 256,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/scotch/skin.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Use 新艾雷斯 for the city."
+      }
+    },
+    {
+      "csv_row": 22,
+      "image_id": "5f75079b63650fd7df426de744e861a2afbf5f90ae5179742bfceece8160a6c2",
+      "region_id": "late-print-22",
+      "box": [
+        358,
+        314,
+        380,
+        324
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_pillar.tga.png",
+          "file_sha256": "1c355f638fbe010074eb34ac1ef80ceaccc4c00e202af9c917a747b8c32547f2",
+          "image_id": "5f75079b63650fd7df426de744e861a2afbf5f90ae5179742bfceece8160a6c2",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_pillar.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Small blueprint label. Translate visible descriptive words only. Distinguish roll (滚转) from pitch (俯仰), and preserve equipment numerical identifiers and leader lines."
+      }
+    },
+    {
+      "csv_row": 23,
+      "image_id": "5f75079b63650fd7df426de744e861a2afbf5f90ae5179742bfceece8160a6c2",
+      "region_id": "late-print-23",
+      "box": [
+        397,
+        23,
+        427,
+        31
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_pillar.tga.png",
+          "file_sha256": "1c355f638fbe010074eb34ac1ef80ceaccc4c00e202af9c917a747b8c32547f2",
+          "image_id": "5f75079b63650fd7df426de744e861a2afbf5f90ae5179742bfceece8160a6c2",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_pillar.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Small blueprint label. Translate visible descriptive words only. Distinguish roll (滚转) from pitch (俯仰), and preserve equipment numerical identifiers and leader lines."
+      }
+    },
+    {
+      "csv_row": 24,
+      "image_id": "5f75079b63650fd7df426de744e861a2afbf5f90ae5179742bfceece8160a6c2",
+      "region_id": "late-print-24",
+      "box": [
+        95,
+        177,
+        128,
+        193
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_pillar.tga.png",
+          "file_sha256": "1c355f638fbe010074eb34ac1ef80ceaccc4c00e202af9c917a747b8c32547f2",
+          "image_id": "5f75079b63650fd7df426de744e861a2afbf5f90ae5179742bfceece8160a6c2",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_pillar.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Small blueprint label. Translate visible descriptive words only. Distinguish roll (滚转) from pitch (俯仰), and preserve equipment numerical identifiers and leader lines."
+      }
+    },
+    {
+      "csv_row": 25,
+      "image_id": "5f75079b63650fd7df426de744e861a2afbf5f90ae5179742bfceece8160a6c2",
+      "region_id": "late-print-25",
+      "box": [
+        134,
+        278,
+        147,
+        286
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_pillar.tga.png",
+          "file_sha256": "1c355f638fbe010074eb34ac1ef80ceaccc4c00e202af9c917a747b8c32547f2",
+          "image_id": "5f75079b63650fd7df426de744e861a2afbf5f90ae5179742bfceece8160a6c2",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_pillar.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Small blueprint label. Translate visible descriptive words only. Distinguish roll (滚转) from pitch (俯仰), and preserve equipment numerical identifiers and leader lines."
+      }
+    },
+    {
+      "csv_row": 26,
+      "image_id": "5f75079b63650fd7df426de744e861a2afbf5f90ae5179742bfceece8160a6c2",
+      "region_id": "late-print-26",
+      "box": [
+        393,
+        291,
+        410,
+        298
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_pillar.tga.png",
+          "file_sha256": "1c355f638fbe010074eb34ac1ef80ceaccc4c00e202af9c917a747b8c32547f2",
+          "image_id": "5f75079b63650fd7df426de744e861a2afbf5f90ae5179742bfceece8160a6c2",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_pillar.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Small blueprint label. Translate visible descriptive words only. Distinguish roll (滚转) from pitch (俯仰), and preserve equipment numerical identifiers and leader lines."
+      }
+    },
+    {
+      "csv_row": 27,
+      "image_id": "5f75079b63650fd7df426de744e861a2afbf5f90ae5179742bfceece8160a6c2",
+      "region_id": "late-print-27",
+      "box": [
+        337,
+        434,
+        371,
+        443
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_pillar.tga.png",
+          "file_sha256": "1c355f638fbe010074eb34ac1ef80ceaccc4c00e202af9c917a747b8c32547f2",
+          "image_id": "5f75079b63650fd7df426de744e861a2afbf5f90ae5179742bfceece8160a6c2",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_pillar.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Small blueprint label. Translate visible descriptive words only. Distinguish roll (滚转) from pitch (俯仰), and preserve equipment numerical identifiers and leader lines."
+      }
+    },
+    {
+      "csv_row": 28,
+      "image_id": "5f75079b63650fd7df426de744e861a2afbf5f90ae5179742bfceece8160a6c2",
+      "region_id": "late-print-28",
+      "box": [
+        376,
+        434,
+        389,
+        443
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_pillar.tga.png",
+          "file_sha256": "1c355f638fbe010074eb34ac1ef80ceaccc4c00e202af9c917a747b8c32547f2",
+          "image_id": "5f75079b63650fd7df426de744e861a2afbf5f90ae5179742bfceece8160a6c2",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_pillar.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Small blueprint label. Translate visible descriptive words only. Distinguish roll (滚转) from pitch (俯仰), and preserve equipment numerical identifiers and leader lines."
+      }
+    },
+    {
+      "csv_row": 29,
+      "image_id": "5f75079b63650fd7df426de744e861a2afbf5f90ae5179742bfceece8160a6c2",
+      "region_id": "late-print-29",
+      "box": [
+        392,
+        435,
+        482,
+        442
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_pillar.tga.png",
+          "file_sha256": "1c355f638fbe010074eb34ac1ef80ceaccc4c00e202af9c917a747b8c32547f2",
+          "image_id": "5f75079b63650fd7df426de744e861a2afbf5f90ae5179742bfceece8160a6c2",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_pillar.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Small blueprint label. Translate visible descriptive words only. Distinguish roll (滚转) from pitch (俯仰), and preserve equipment numerical identifiers and leader lines."
+      }
+    },
+    {
+      "csv_row": 30,
+      "image_id": "5f75079b63650fd7df426de744e861a2afbf5f90ae5179742bfceece8160a6c2",
+      "region_id": "late-print-30",
+      "box": [
+        392,
+        441,
+        464,
+        448
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_pillar.tga.png",
+          "file_sha256": "1c355f638fbe010074eb34ac1ef80ceaccc4c00e202af9c917a747b8c32547f2",
+          "image_id": "5f75079b63650fd7df426de744e861a2afbf5f90ae5179742bfceece8160a6c2",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_pillar.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Small blueprint label. Translate visible descriptive words only. Distinguish roll (滚转) from pitch (俯仰), and preserve equipment numerical identifiers and leader lines."
+      }
+    },
+    {
+      "csv_row": 31,
+      "image_id": "5f75079b63650fd7df426de744e861a2afbf5f90ae5179742bfceece8160a6c2",
+      "region_id": "late-print-31",
+      "box": [
+        391,
+        486,
+        424,
+        492
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_pillar.tga.png",
+          "file_sha256": "1c355f638fbe010074eb34ac1ef80ceaccc4c00e202af9c917a747b8c32547f2",
+          "image_id": "5f75079b63650fd7df426de744e861a2afbf5f90ae5179742bfceece8160a6c2",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_pillar.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Small blueprint label. Translate visible descriptive words only. Distinguish roll (滚转) from pitch (俯仰), and preserve equipment numerical identifiers and leader lines."
+      }
+    },
+    {
+      "csv_row": 32,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "late-print-32",
+      "box": [
+        100,
+        39,
+        109,
+        44
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Printed header in an equipment matrix. The small numeric item and zone entries are references and must remain where they are."
+      }
+    },
+    {
+      "csv_row": 33,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "late-print-33",
+      "box": [
+        257,
+        39,
+        267,
+        44
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Printed header in an equipment matrix. The small numeric item and zone entries are references and must remain where they are."
+      }
+    },
+    {
+      "csv_row": 34,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "late-print-34",
+      "box": [
+        239,
+        39,
+        253,
+        44
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Printed header in an equipment matrix. The small numeric item and zone entries are references and must remain where they are."
+      }
+    },
+    {
+      "csv_row": 35,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "late-print-35",
+      "box": [
+        398,
+        39,
+        413,
+        44
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Printed header in an equipment matrix. The small numeric item and zone entries are references and must remain where they are."
+      }
+    },
+    {
+      "csv_row": 36,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "late-print-36",
+      "box": [
+        166,
+        47,
+        191,
+        52
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Printed header in an equipment matrix. The small numeric item and zone entries are references and must remain where they are."
+      }
+    },
+    {
+      "csv_row": 37,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "late-print-37",
+      "box": [
+        156,
+        173,
+        201,
+        180
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Printed header in an equipment matrix. The small numeric item and zone entries are references and must remain where they are."
+      }
+    },
+    {
+      "csv_row": 38,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "late-print-38",
+      "box": [
+        162,
+        359,
+        202,
+        365
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Printed header in an equipment matrix. The small numeric item and zone entries are references and must remain where they are."
+      }
+    },
+    {
+      "csv_row": 39,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "late-print-39",
+      "box": [
+        151,
+        453,
+        222,
+        460
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Printed header in an equipment matrix. The small numeric item and zone entries are references and must remain where they are."
+      }
+    },
+    {
+      "csv_row": 40,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "late-print-40",
+      "box": [
+        321,
+        149,
+        354,
+        155
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Printed header in an equipment matrix. The small numeric item and zone entries are references and must remain where they are."
+      }
+    },
+    {
+      "csv_row": 41,
+      "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+      "region_id": "late-print-41",
+      "box": [
+        318,
+        250,
+        354,
+        257
+      ],
+      "sources": [
+        {
+          "path": "models/plans/blueprint_matrix.tga.png",
+          "file_sha256": "704abdae5615658d3daac8222b39af3b4054f4161531bf2c0e7483a0aeb317fd",
+          "image_id": "853f582a79cfb69afc17d0e67b80aa26914029e56fca0979e4d5d9c446bf0e2e",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/plans/blueprint_matrix.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Printed header in an equipment matrix. The small numeric item and zone entries are references and must remain where they are."
+      }
+    }
+  ]
+}

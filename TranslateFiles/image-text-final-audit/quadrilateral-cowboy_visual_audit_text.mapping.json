@@ -1,0 +1,277 @@
+{
+  "schema": 1,
+  "csv_sha256": "4af5417c8411804b15f6d67c6de1f541f4d4cd8d442dd2173345fdcf9d7900d4",
+  "records": 9,
+  "regions": [
+    {
+      "image_id": "576ef4309d5d4093f4d67d60781187cf612d7b82bf7a1f98fd39635a4cd1c6a6",
+      "csv_row": 1,
+      "box": [
+        3,
+        4,
+        64,
+        29
+      ],
+      "region_id": "visual-audit-1",
+      "sources": [
+        {
+          "path": "models/cybervendor/bodypart_arm.tga.png",
+          "file_sha256": "0d34a0affa8bca7bb316a04387913173d2349cb06734c652481f28eb864d80a2",
+          "image_id": "576ef4309d5d4093f4d67d60781187cf612d7b82bf7a1f98fd39635a4cd1c6a6",
+          "width": 128,
+          "height": 32,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/cybervendor/bodypart_arm.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Three letters on the prosthetic arm selector. It means the arm body part; use 手臂. Game HUD ARM is an unrelated status."
+      }
+    },
+    {
+      "image_id": "b625bfea3865deb5d07b60119a0ba48f28e52f3931b03dbbfe109684399496a9",
+      "csv_row": 2,
+      "box": [
+        28,
+        16,
+        50,
+        236
+      ],
+      "region_id": "visual-audit-2",
+      "sources": [
+        {
+          "path": "models/airlock/door_round.tga.png",
+          "file_sha256": "a4cd70ba0aa4d43cabf267f6d90eda95a3425a763e43b4995b0efedb22304f4e",
+          "image_id": "b625bfea3865deb5d07b60119a0ba48f28e52f3931b03dbbfe109684399496a9",
+          "width": 256,
+          "height": 256,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/airlock/door_round.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Red safety print is upside down on the atlas. It warns that the airlock opens directly into outer space."
+      }
+    },
+    {
+      "image_id": "393a8e9df676195e9e6f7bfff997fc69e0bfb41030f6f7919ed3cd4493310551",
+      "csv_row": 3,
+      "box": [
+        167,
+        88,
+        199,
+        161
+      ],
+      "region_id": "visual-audit-3",
+      "sources": [
+        {
+          "path": "models/harddrive/skin.tga.png",
+          "file_sha256": "0b36727dc0876cbc469bdaee52f5c758051f62cbf86a7d0b07928bd58fd1813c",
+          "image_id": "393a8e9df676195e9e6f7bfff997fc69e0bfb41030f6f7919ed3cd4493310551",
+          "width": 256,
+          "height": 256,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/harddrive/skin.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Green warning on a retro hard-drive label, 90-degree print orientation. The interrupter is a mechanical device part."
+      }
+    },
+    {
+      "image_id": "393a8e9df676195e9e6f7bfff997fc69e0bfb41030f6f7919ed3cd4493310551",
+      "csv_row": 4,
+      "box": [
+        208,
+        89,
+        238,
+        161
+      ],
+      "region_id": "visual-audit-4",
+      "sources": [
+        {
+          "path": "models/harddrive/skin.tga.png",
+          "file_sha256": "0b36727dc0876cbc469bdaee52f5c758051f62cbf86a7d0b07928bd58fd1813c",
+          "image_id": "393a8e9df676195e9e6f7bfff997fc69e0bfb41030f6f7919ed3cd4493310551",
+          "width": 256,
+          "height": 256,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/harddrive/skin.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Second half of the warning. Magnetic heads and the disk can be damaged. Preserve the original arrow in the center."
+      }
+    },
+    {
+      "image_id": "8ae19ebe8041a0561c62ecc7886d34e09b87e6d06540377bdf642c336d0a2a40",
+      "csv_row": 5,
+      "box": [
+        7,
+        127,
+        250,
+        252
+      ],
+      "region_id": "visual-audit-5",
+      "sources": [
+        {
+          "path": "models/porthole/skin.tga.png",
+          "file_sha256": "3585a5e03038888e5141735c521dd6fbfa687814c7dfb97ea4689778e2679c7d",
+          "image_id": "8ae19ebe8041a0561c62ecc7886d34e09b87e6d06540377bdf642c336d0a2a40",
+          "width": 256,
+          "height": 256,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/porthole/skin.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Lettering on the bottom arc of a security window on a funicular. Upper arc HERXHEIMER is the maker and stays as its brand mark."
+      }
+    },
+    {
+      "image_id": "9d5ab4d30d4bae49e47cb3bd75733861705c50151c25ede195e83cf8f8bb9dc7",
+      "csv_row": 6,
+      "box": [
+        5,
+        649,
+        61,
+        1023
+      ],
+      "region_id": "visual-audit-6",
+      "sources": [
+        {
+          "path": "models/spaceelevator/signage2.tga.png",
+          "file_sha256": "60984443d6d2a9fa1ed7f15d2e00fe50f464f324e1700d3504762d5f0aadb930",
+          "image_id": "9d5ab4d30d4bae49e47cb3bd75733861705c50151c25ede195e83cf8f8bb9dc7",
+          "width": 128,
+          "height": 1024,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/spaceelevator/signage2.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Segment of the ABBY YOYO SPACE ELEVATOR name. Match the project term 艾比·尤尤太空电梯. Translate just the word SPACE in that name."
+      }
+    },
+    {
+      "image_id": "9d5ab4d30d4bae49e47cb3bd75733861705c50151c25ede195e83cf8f8bb9dc7",
+      "csv_row": 7,
+      "box": [
+        68,
+        399,
+        126,
+        1019
+      ],
+      "region_id": "visual-audit-7",
+      "sources": [
+        {
+          "path": "models/spaceelevator/signage2.tga.png",
+          "file_sha256": "60984443d6d2a9fa1ed7f15d2e00fe50f464f324e1700d3504762d5f0aadb930",
+          "image_id": "9d5ab4d30d4bae49e47cb3bd75733861705c50151c25ede195e83cf8f8bb9dc7",
+          "width": 128,
+          "height": 1024,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/spaceelevator/signage2.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Segment of the ABBY YOYO SPACE ELEVATOR name. Match the project term 艾比·尤尤太空电梯. Translate just the word ELEVATOR in that name."
+      }
+    },
+    {
+      "image_id": "e17d23da3b75cc403c6506a8f06447d188b543879e8291380beb1f9aaf2dfdb5",
+      "csv_row": 8,
+      "box": [
+        4,
+        3,
+        124,
+        510
+      ],
+      "region_id": "visual-audit-8",
+      "sources": [
+        {
+          "path": "models/trainwebbing/malta.tga.png",
+          "file_sha256": "ace243d17973494ee083727664e1fa455e2ec9e82a134a2668fc5124f4fe7139",
+          "image_id": "e17d23da3b75cc403c6506a8f06447d188b543879e8291380beb1f9aaf2dfdb5",
+          "width": 128,
+          "height": 512,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "models/trainwebbing/malta.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Printed vertically along a rail panel. It is the existing place name 马耳他."
+      }
+    },
+    {
+      "image_id": "a3050802332a4e4b4f0811d7adbb4ba04e8d8fdfb87a525c8d7547baabe8241f",
+      "csv_row": 9,
+      "box": [
+        74,
+        0,
+        116,
+        64
+      ],
+      "region_id": "visual-audit-9",
+      "sources": [
+        {
+          "path": "textures/fx/arrow.tga.png",
+          "file_sha256": "832addeb4ac6c4336075456f94db209f8d8ca0ef8acc702871a9fe58d0421412",
+          "image_id": "a3050802332a4e4b4f0811d7adbb4ba04e8d8fdfb87a525c8d7547baabe8241f",
+          "width": 128,
+          "height": 64,
+          "provenance": {
+            "archive": "pak000.pk4",
+            "resource": "textures/fx/arrow.tga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "reason": "Guidance arrow for moving along the train level. Concise instruction. The arrow below the print remains."
+      }
+    }
+  ]
+}

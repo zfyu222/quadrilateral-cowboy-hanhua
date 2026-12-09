@@ -1,0 +1,187 @@
+{
+  "schema": 1,
+  "records": 13,
+  "csv_sha256": "d9372f1f731b9250a9a7910b45a9738d3fe9d5a37bcb68c93c3904cad41c8f9f",
+  "regions": [
+    {
+      "csv_row": 1,
+      "image_id": "b64eaebebb13d5a8ed609e3e21599a1c20ec4d29bca50053141e8e39cd36f66a",
+      "box": [
+        54,
+        236,
+        153,
+        246
+      ],
+      "resource": "models/book/quadratic.tga",
+      "source_image_sha256": "d2e3d91f1ae20d6ccb240bb9995ba42688f5524c9dc56cd5ce234ee300ed7f66"
+    },
+    {
+      "csv_row": 2,
+      "image_id": "38115bdc3fdc35fcd60d6fcca3a5acc12c233d5248f93a6672bc7e1126da855b",
+      "box": [
+        72,
+        231,
+        266,
+        256
+      ],
+      "resource": "models/paper/artreceipt.tga",
+      "source_image_sha256": "b1890115d2a1efda2469654abbd4eee2a49c0f13a646fdd7298637402de38d19"
+    },
+    {
+      "csv_row": 3,
+      "image_id": "38115bdc3fdc35fcd60d6fcca3a5acc12c233d5248f93a6672bc7e1126da855b",
+      "box": [
+        72,
+        267,
+        237,
+        294
+      ],
+      "resource": "models/paper/artreceipt.tga",
+      "source_image_sha256": "b1890115d2a1efda2469654abbd4eee2a49c0f13a646fdd7298637402de38d19"
+    },
+    {
+      "csv_row": 4,
+      "image_id": "38115bdc3fdc35fcd60d6fcca3a5acc12c233d5248f93a6672bc7e1126da855b",
+      "box": [
+        72,
+        332,
+        241,
+        364
+      ],
+      "resource": "models/paper/artreceipt.tga",
+      "source_image_sha256": "b1890115d2a1efda2469654abbd4eee2a49c0f13a646fdd7298637402de38d19"
+    },
+    {
+      "csv_row": 5,
+      "image_id": "38115bdc3fdc35fcd60d6fcca3a5acc12c233d5248f93a6672bc7e1126da855b",
+      "box": [
+        72,
+        368,
+        315,
+        398
+      ],
+      "resource": "models/paper/artreceipt.tga",
+      "source_image_sha256": "b1890115d2a1efda2469654abbd4eee2a49c0f13a646fdd7298637402de38d19"
+    },
+    {
+      "csv_row": 6,
+      "image_id": "38115bdc3fdc35fcd60d6fcca3a5acc12c233d5248f93a6672bc7e1126da855b",
+      "box": [
+        72,
+        405,
+        242,
+        434
+      ],
+      "resource": "models/paper/artreceipt.tga",
+      "source_image_sha256": "b1890115d2a1efda2469654abbd4eee2a49c0f13a646fdd7298637402de38d19"
+    },
+    {
+      "csv_row": 7,
+      "image_id": "d330b5db07624bca1e3b4fbf11f30e62ed9a3ae079efedfd698b278e5a5a8735",
+      "box": [
+        33,
+        152,
+        490,
+        445
+      ],
+      "resource": "models/pills/skin.tga",
+      "source_image_sha256": "ea9d3b5fb6904d74d560c35c4a54710e28ef07b6030dc88cb7818350379070f1"
+    },
+    {
+      "csv_row": 8,
+      "image_id": "a122cd2c93a02c69e8ac36d16448b01086fb77a959b1fd67a2cce1a9491ee11f",
+      "box": [
+        65,
+        236,
+        161,
+        250
+      ],
+      "resource": "models/scotch/aorta.tga",
+      "source_image_sha256": "67462575801c9bbfe760279ac82a30bd3da560fc63cba0abd3af3af37169d25c"
+    },
+    {
+      "csv_row": 9,
+      "image_id": "a122cd2c93a02c69e8ac36d16448b01086fb77a959b1fd67a2cce1a9491ee11f",
+      "box": [
+        25,
+        419,
+        203,
+        444
+      ],
+      "resource": "models/scotch/aorta.tga",
+      "source_image_sha256": "67462575801c9bbfe760279ac82a30bd3da560fc63cba0abd3af3af37169d25c"
+    },
+    {
+      "csv_row": 10,
+      "image_id": "706b65fffc5d2a32124ef5409cac91452483fffaa1c4ac7d09b4ebe17f554946",
+      "box": [
+        122,
+        42,
+        392,
+        124
+      ],
+      "resource": "models/hatch/skin.tga",
+      "source_image_sha256": "28b6103ef75cd69f1a471d4be310fde4924e85537a3feacc55972623c55a1918"
+    },
+    {
+      "csv_row": 10,
+      "image_id": "d8be06f75f875de203aaa264339c4e77d7c6edce8990b1d153143ed0759ce1dd",
+      "box": [
+        121,
+        35,
+        390,
+        119
+      ],
+      "resource": "textures/metal/hatch.tga",
+      "source_image_sha256": "2033ac7a7ab68cb3fbc2849e1393ae2f3a4ea3e5b0570e929e763f4153ded70f"
+    },
+    {
+      "csv_row": 10,
+      "image_id": "c9a6e87bab1be9cd277a6c1e99eeb77a37474646ecc69b2496a7518b7727ec38",
+      "box": [
+        121,
+        42,
+        390,
+        124
+      ],
+      "resource": "textures/signs/hatchsign.tga",
+      "source_image_sha256": "eeb8669a0450a928487e0893fdba76cb43ab774ecef0f08bd725d25902790815"
+    },
+    {
+      "csv_row": 11,
+      "image_id": "1337a8ada341b004c9ae7be99afedfb5c374f9a789a695746f1257ca82e7f335",
+      "box": [
+        54,
+        147,
+        458,
+        209
+      ],
+      "resource": "textures/signs/outofservice.tga",
+      "source_image_sha256": "590b28cf9632c7a326d53a5d30b7599cfb2cf3d7597b69998dcc5728503a568b"
+    },
+    {
+      "csv_row": 12,
+      "image_id": "1337a8ada341b004c9ae7be99afedfb5c374f9a789a695746f1257ca82e7f335",
+      "box": [
+        54,
+        284,
+        457,
+        386
+      ],
+      "resource": "textures/signs/outofservice.tga",
+      "source_image_sha256": "590b28cf9632c7a326d53a5d30b7599cfb2cf3d7597b69998dcc5728503a568b"
+    },
+    {
+      "csv_row": 13,
+      "image_id": "faf38b3ca218316a5d060ac1fb90afde80bb97136d294bdf1a61246df0bc3621",
+      "box": [
+        64,
+        9,
+        445,
+        54
+      ],
+      "resource": "textures/signs/tether_signs_observation.tga",
+      "source_image_sha256": "4fda8e8bea542862fd61fe7a662ea35619257cba616a530251a1eefadbd89247"
+    }
+  ]
+}

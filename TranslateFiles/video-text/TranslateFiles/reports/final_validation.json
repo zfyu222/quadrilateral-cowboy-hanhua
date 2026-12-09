@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "source_sha256": "01191efb5d674d37ab304b8c6a018da6d570962b8ab470c18bb2d9ccb7c70d0a",
+  "translation_sha256": "64c3fc681fb3461cccf3a3b6e6a05617dc38ec3ada78120de5a6db01afa88fc1",
+  "records": 41,
+  "semantic_review": "full"
+}
